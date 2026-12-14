@@ -1698,6 +1698,7 @@ function renderBattle() {
         <div class="row"><span>🏠 Villages visited</span><b>${G.stats.villages}</b></div>
         <div class="row"><span>🪙 Gold earned</span><b>${G.stats.gold}</b></div>
         <div class="row"><span>💥 Critical hits</span><b>${G.stats.crits}</b></div>
+        <div class="row"><span>🚨 Danger tiles</span><b>${dangerSet().size} of 117</b></div>
         ${boss ? `<div class="row"><span>💀 ${esc(boss.name)}</span><b>HP ${boss.hp}/${boss.maxhp}</b></div>` : ''}
         <div class="row"><span>⚔️ Triangle</span><b>sword&gt;axe&gt;lance&gt;sword</b></div>
         <div class="row"><span>⚡ Double attack</span><b>SPD difference ≥ 4</b></div>
